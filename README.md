@@ -19,6 +19,10 @@ it from your phone over Tailscale.
 - No cloud service, no account, no database, no telemetry — nothing leaves your
   tailnet
 
+**Download:** grab `tail-snap.exe` from the
+[latest release](https://github.com/Thanatad/tail-snap/releases/latest) — no
+Python needed.
+
 ## Quick start (Windows)
 
 **Option A — the app (no Python needed):** double-click **`tail-snap.exe`**.
@@ -169,6 +173,11 @@ README; tail-snap itself captures your real display at native resolution.
 | `docs/` | README screenshots |
 | `README.md` | Setup and usage (English + ไทย) |
 | `AGENTS.md` | Architecture notes and context for future sessions |
+| `LICENSE` | MIT license |
+
+## License
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Thanatad.
 
 ---
 
@@ -189,6 +198,9 @@ README; tail-snap itself captures your real display at native resolution.
 - ปุ่ม "Share to Gemini" ผ่าน Web Share API เมื่อเปิดผ่าน HTTPS
 - ปุ่ม Copy Image จะวางเป็น PNG บนคลิปบอร์ดเสมอ แม้ภาพที่แคปจะเป็น JPEG
 - ไม่มีคลาวด์ ไม่มีบัญชี ไม่มีฐานข้อมูล ไม่มี telemetry — ข้อมูลไม่ออกจาก tailnet
+
+**ดาวน์โหลด:** รับ `tail-snap.exe` ได้ที่
+[release ล่าสุด](https://github.com/Thanatad/tail-snap/releases/latest) — ไม่ต้องติดตั้ง Python
 
 ### เริ่มใช้งาน (Windows)
 
@@ -318,3 +330,9 @@ tailscale serve status
 | `docs/` | รูปประกอบใน README |
 | `README.md` | วิธีติดตั้งและใช้งาน (English + ไทย) |
 | `AGENTS.md` | บันทึกสถาปัตยกรรมและบริบทสำหรับเซสชันถัดไป |
+| `LICENSE` | สัญญาอนุญาต MIT |
+
+### สัญญาอนุญาต
+
+โปรเจกต์นี้ใช้สัญญาอนุญาต MIT — ดูรายละเอียดใน [LICENSE](LICENSE)
+สงวนลิขสิทธิ์ (c) 2026 Thanatad

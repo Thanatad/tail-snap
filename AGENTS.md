@@ -35,6 +35,7 @@ mobile UI, taps a capture button, and can view, copy, or share the capture
 | `tail-snap.exe` | Built app (generated; safe to delete and rebuild) |
 | `README.md` | User-facing setup and troubleshooting (English + Thai) |
 | `AGENTS.md` | This file |
+| `LICENSE` | MIT license |
 
 ## Architecture
 
@@ -257,6 +258,13 @@ curl http://localhost:5000/monitors
 curl -o left.jpg "http://localhost:5000/capture/left"
 curl -o full.jpg "http://localhost:5000/capture/full?monitor=2"
 curl -o full.png "http://localhost:5000/capture/full?monitor=2&format=png"
+```
+
+Publishing a build (see `version_info.txt` for the version number):
+
+```bat
+build_exe.bat --no-pause
+gh release create v1.0.0 dist\tail-snap.exe --title "tail-snap 1.0.0" --notes "..."
 ```
 
 ## Invariants
