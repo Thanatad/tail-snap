@@ -7,3 +7,8 @@ tail-snap.exe
 Thumbs.db
 .DS_Store
 *.log
+
+# AI notes live in ../agent-context (local symlinks, not repo content)
+AGENTS.md
+.ai-docs
+.ai-docs/
