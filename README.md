@@ -172,8 +172,11 @@ README; tail-snap itself captures your real display at native resolution.
 | `tools/make_icons.py` | Generates `assets/tail-snap.ico` and `.png` |
 | `docs/` | README screenshots |
 | `README.md` | Setup and usage (English + ไทย) |
-| `AGENTS.md` | Architecture notes and context for future sessions |
 | `LICENSE` | MIT license |
+
+> Architecture notes for AI agents live outside this repo, in a local
+> `agent-context` folder that is symlinked into the project as `AGENTS.md`
+> (git-ignored), so they never ship with the public repository.
 
 ## License
 
@@ -329,8 +332,10 @@ tailscale serve status
 | `tools/make_icons.py` | สร้าง `assets/tail-snap.ico` และ `.png` |
 | `docs/` | รูปประกอบใน README |
 | `README.md` | วิธีติดตั้งและใช้งาน (English + ไทย) |
-| `AGENTS.md` | บันทึกสถาปัตยกรรมและบริบทสำหรับเซสชันถัดไป |
 | `LICENSE` | สัญญาอนุญาต MIT |
+
+> บันทึกสถาปัตยกรรมสำหรับ AI agent ไม่ได้อยู่ใน repo นี้ แต่เก็บไว้นอก repo ในโฟลเดอร์
+> `agent-context` แล้ว symlink เข้ามาเป็น `AGENTS.md` (ถูก gitignore) จึงไม่ติดไปกับ repo สาธารณะ
 
 ### สัญญาอนุญาต
 
